@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Simple global reset for cleaner look */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Global font variables + application */
+:root {
+  --font-sans: 'Lato', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  --font-serif: 'Merriweather', Georgia, 'Times New Roman', Times, serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  line-height: 1.6;
+  background-color: #f9fafb;
+  color: #111827;
+}
+
+/* Headings & serif typography */
+h1, h2, h3, h4, h5, h6,
+.font-serif,
+.text-serif {
+  font-family: var(--font-serif);
+}
+
+/* Optional: stronger weights for headings */
+h1, h2 {
+  font-weight: 900;
+}
+
+h3, h4 {
+  font-weight: 700;
+}
+
+/* Better readability for paragraphs and small text */
+p, li, span, small {
+  font-weight: 400;
+}
+
+/* Utility classes you can use anywhere */
+.font-sans { font-family: var(--font-sans); }
+.font-serif { font-family: var(--font-serif); }
+.font-light { font-weight: 300; }
+.font-normal { font-weight: 400; }
+.font-medium { font-weight: 500; }
+.font-bold { font-weight: 700; }
+.font-black { font-weight: 900; }
